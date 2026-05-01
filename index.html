@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Movie Ticket Booking</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>🎬 Movie Ticket Booking</h1>
+
+  <!-- Movie Selection -->
+  <div class="movie-container">
+    <label>Select Movie:</label>
+    <select id="movie">
+      <option value="150">RRR - ₹150</option>
+      <option value="200">Baahubali - ₹200</option>
+      <option value="180">Pushpa - ₹180</option>
+      <option value="220">Salaar - ₹220</option>
+    </select>
+  </div>
+
+  <!-- Seat Layout -->
+  <div class="container">
+    <div class="screen"></div>
+
+    <div class="row">
+      <div class="seat"></div>
+      <div class="seat"></div>
+      <div class="seat"></div>
+      <div class="seat"></div>
+      <div class="seat"></div>
+      <div class="seat"></div>
+      <div class="seat"></div>
+      <div class="seat"></div>
+    </div>
+
+    <div class="row">
+      <div class="seat"></div>
+      <div class="seat occupied"></div>
+      <div class="seat"></div>
+      <div class="seat"></div>
+      <div class="seat"></div>
+      <div class="seat occupied"></div>
+      <div class="seat"></div>
+      <div class="seat"></div>
+    </div>
+
+    <div class="row">
+      <div class="seat"></div>
+      <div class="seat"></div>
+      <div class="seat"></div>
+      <div class="seat"></div>
+      <div class="seat"></div>
+      <div class="seat"></div>
+      <div class="seat"></div>
+      <div class="seat"></div>
+    </div>
+  </div>
+
+  <!-- Summary -->
+  <p>You have selected <span id="count">0</span> seats for ₹<span id="total">0</span></p>
+
+  <!-- Button -->
+  <button onclick="bookTickets()">Book Now</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
